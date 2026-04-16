@@ -1,0 +1,10 @@
+E:\Program Files (x86)\Steam\userdata\Integ\Pimentel_IT201NS_Midterm_LabActivity1\Pimentel_IT201NS_Midterm_LabActivity1\bin\Debug\Pimentel_IT201NS_Midterm_LabActivity1.exe.config
+E:\Program Files (x86)\Steam\userdata\Integ\Pimentel_IT201NS_Midterm_LabActivity1\Pimentel_IT201NS_Midterm_LabActivity1\bin\Debug\Pimentel_IT201NS_Midterm_LabActivity1.exe
+E:\Program Files (x86)\Steam\userdata\Integ\Pimentel_IT201NS_Midterm_LabActivity1\Pimentel_IT201NS_Midterm_LabActivity1\bin\Debug\Pimentel_IT201NS_Midterm_LabActivity1.pdb
+E:\Program Files (x86)\Steam\userdata\Integ\Pimentel_IT201NS_Midterm_LabActivity1\Pimentel_IT201NS_Midterm_LabActivity1\obj\Debug\Pimentel_IT201NS_Midterm_LabActivity1.csproj.AssemblyReference.cache
+E:\Program Files (x86)\Steam\userdata\Integ\Pimentel_IT201NS_Midterm_LabActivity1\Pimentel_IT201NS_Midterm_LabActivity1\obj\Debug\Pimentel_IT201NS_Midterm_LabActivity1.Form1.resources
+E:\Program Files (x86)\Steam\userdata\Integ\Pimentel_IT201NS_Midterm_LabActivity1\Pimentel_IT201NS_Midterm_LabActivity1\obj\Debug\Pimentel_IT201NS_Midterm_LabActivity1.Properties.Resources.resources
+E:\Program Files (x86)\Steam\userdata\Integ\Pimentel_IT201NS_Midterm_LabActivity1\Pimentel_IT201NS_Midterm_LabActivity1\obj\Debug\Pimentel_IT201NS_Midterm_LabActivity1.csproj.GenerateResource.cache
+E:\Program Files (x86)\Steam\userdata\Integ\Pimentel_IT201NS_Midterm_LabActivity1\Pimentel_IT201NS_Midterm_LabActivity1\obj\Debug\Pimentel_IT201NS_Midterm_LabActivity1.csproj.CoreCompileInputs.cache
+E:\Program Files (x86)\Steam\userdata\Integ\Pimentel_IT201NS_Midterm_LabActivity1\Pimentel_IT201NS_Midterm_LabActivity1\obj\Debug\Pimentel_IT201NS_Midterm_LabActivity1.exe
+E:\Program Files (x86)\Steam\userdata\Integ\Pimentel_IT201NS_Midterm_LabActivity1\Pimentel_IT201NS_Midterm_LabActivity1\obj\Debug\Pimentel_IT201NS_Midterm_LabActivity1.pdb
